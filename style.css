@@ -1,0 +1,14 @@
+body{
+   background-color: aliceblue;
+   text-align:center;
+   padding:50px;
+}
+h1{
+  color:purple;
+}
+p{
+  font-sixe: 18px;
+}
+a{
+  color: blue;
+}
